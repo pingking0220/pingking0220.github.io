@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>力行國小行政服務</title>
-<meta name="description" content="力行國小行政服務入口：場地預約、頒獎典禮座位預約、課表查詢、平板借還">
+<meta name="description" content="力行國小行政服務入口：場地預約、頒獎典禮座位預約、視聽教室直播、課表查詢、平板借還">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <script>
@@ -75,6 +75,9 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;
 .c2 .pal{background:#EEEBFF}.c2 .tag{background:#EEEBFF;color:#4B3BC4}
 .c3{--c:#FF8A4C;--g:linear-gradient(135deg,#FF8A4C,#FF6F8E 60%,#FF6FA0);--sh:rgba(255,111,142,.3)}
 .c3 .pal{background:#FFEEE3}.c3 .tag{background:#FFEEE3;color:#B44A10}
+.c5{--c:#D94876;--g:linear-gradient(135deg,#BF285D,#DB3E6A 55%,#CB345F);--sh:rgba(219,62,106,.25)}
+.c5 .pal,.c5 .tag{background:#FFE8F0;color:#A91B50}
+.card:nth-child(5){animation-delay:.32s}
 .c4{--c:#2E8BFF;--g:linear-gradient(135deg,#2E7BFF,#3FA9FF 55%,#4FCFE6);--sh:rgba(46,123,255,.3)}
 .c4 .pal{background:#E3F0FF}.c4 .tag{background:#E3F0FF;color:#1B5FCC}
 
@@ -197,6 +200,32 @@ footer a{color:var(--soft)}
       </div>
     </section>
 
+    <section class="card c5">
+      <div class="top">
+        <div class="pal" aria-hidden="true">
+          <svg viewBox="0 0 80 80" fill="none">
+            <path d="M54 34 73 23v37L54 49Z" fill="#BD305B" stroke="#BD305B" stroke-width="4" stroke-linejoin="round"/>
+            <rect x="6" y="19" width="54" height="45" rx="13" fill="#FF739B"/>
+            <rect x="12" y="26" width="42" height="31" rx="10" fill="#FFF6EB"/>
+            <circle cx="23" cy="40" r="2.8" fill="#2B2B3A"/><circle cx="43" cy="40" r="2.8" fill="#2B2B3A"/>
+            <path d="M29 46q4 5 8 0" stroke="#2B2B3A" stroke-width="2.4" stroke-linecap="round"/>
+            <circle cx="52" cy="16" r="6" fill="#F73558" stroke="white" stroke-width="3"/>
+            <path d="m61 12 5-5m-2 12h7" stroke="#D53563" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div><h2>視聽教室直播</h2><span class="tag">🔒 NAS 帳號・限校內網路</span></div>
+      </div>
+      <p class="desc">立即開播，或先預約活動並分享 YouTube 觀看連結。</p>
+      <ul class="feat">
+        <li>可選公開或不公開，預設不公開</li>
+        <li>開播前自動檢查設備</li>
+        <li>預約後請到場按「開始這場直播」</li>
+      </ul>
+      <div class="acts">
+        <a class="go" href="https://172.17.1.109:18766/" target="_blank" rel="noopener noreferrer">進入直播控制台 <span>→</span></a>
+      </div>
+    </section>
+
     <section class="card c3">
       <div class="top">
         <div class="pal" aria-hidden="true">
@@ -258,7 +287,7 @@ footer a{color:var(--soft)}
 
   <div class="tips">
     <div class="tip"><span class="e">🌐</span><div><b>請用 Chrome、Edge 或 Safari 開啟</b><br>從 LINE、Facebook 裡直接點連結會無法登入。</div></div>
-    <div class="tip"><span class="e">🔑</span><div><b>兩種帳號別搞混</b><br>場地、座位、平板借還用學校 Google 帳號；課表用登入學校電腦的校園帳號。</div></div>
+    <div class="tip"><span class="e">🔑</span><div><b>各系統登入方式</b><br>場地、座位、平板借還用學校 Google 帳號。課表用校園帳號，直播用 NAS 帳號。</div></div>
     <div class="tip"><span class="e">⭐</span><div><b>加入書籤或手機主畫面</b><br>以後從這一頁進入各系統最方便。</div></div>
   </div>
 </div>
